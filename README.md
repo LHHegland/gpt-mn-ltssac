@@ -1,8 +1,8 @@
-# [insert domain name]
+# GPT Knowledge for Minnesota Long-term Services and Supports Advisory Council
 
-**NAMESPACE:** me.hegland-lance.chatgpt.[insert domain name]
+**NAMESPACE:** me.hegland-lance.gpt.mn.ltss.ac
 
-**PURPOSE:** [insert domain name] domain knowledge files for GPT prompts.
+**PURPOSE:** Minnesota Long-term Services and Supports Advisory Council domain knowledge files for GPT prompts.
 
 .
 
